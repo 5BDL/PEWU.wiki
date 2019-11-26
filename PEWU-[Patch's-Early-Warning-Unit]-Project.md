@@ -1,0 +1,11 @@
+Welcome to the PEWU Project wiki!
+
+# Phase 0: Measuring & Build
+* 
+
+# Research
+* Tri-Color Display https://www.adafruit.com/product/4128
+* io.adafruit.com - IFTTT integration to interface with Google Assistant & SMS
+* Feather M4 Express - https://www.adafruit.com/product/3857
+* Feather Air Lift - https://www.adafruit.com/product/4264
+* Force Resistor - https://www.adafruit.com/product/1075
