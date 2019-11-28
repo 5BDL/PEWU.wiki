@@ -9,3 +9,6 @@ Welcome to the PEWU Project wiki!
 * Feather M4 Express - https://www.adafruit.com/product/3857
 * Feather Air Lift - https://www.adafruit.com/product/4264
 * Force Resistor - https://www.adafruit.com/product/1075
+
+# Learnings
+* The eInk display does not have a fast enough refresh rate to use for initial Phase 0 testing - shifting to alpha-numeric or just leverage bluetooth MQTT
