@@ -2,6 +2,7 @@ Welcome to the PEWU Project wiki!
 
 # Phase 0: Measuring & Build
 * Fabrication complete for threshold measurements
+![](https://github.com/5BDL/PEWU/blob/master/JotNot_11-29-2019.pdf)
 ![](https://github.com/5BDL/PEWU/blob/master/IMG_0586.jpeg)
 
 # Phase 1: WiFi & IO Adafruit Integration
