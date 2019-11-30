@@ -1,7 +1,7 @@
 Welcome to the PEWU Project wiki!
 
 # Phase 0: Measuring & Build
-* 
+* Fabrication complete for threshold measurements
 
 # Research
 * Tri-Color Display https://www.adafruit.com/product/4128
@@ -12,3 +12,4 @@ Welcome to the PEWU Project wiki!
 
 # Learnings
 * The eInk display does not have a fast enough refresh rate to use for initial Phase 0 testing - shifting to alpha-numeric or just leverage bluetooth MQTT
+* Fabrication - if burn-through, check for material setting
