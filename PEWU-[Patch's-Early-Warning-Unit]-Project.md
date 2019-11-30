@@ -3,6 +3,8 @@ Welcome to the PEWU Project wiki!
 # Phase 0: Measuring & Build
 * Fabrication complete for threshold measurements
 
+# Phase 1: WiFi & IO Adafruit Integration
+
 # Research
 * Tri-Color Display https://www.adafruit.com/product/4128
 * io.adafruit.com - IFTTT integration to interface with Google Assistant & SMS
